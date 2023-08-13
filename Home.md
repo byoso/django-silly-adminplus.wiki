@@ -28,16 +28,6 @@ urlpatterns = [
 ]
 ```
 
-### Optionnal settings defaults
-
-*settings.py*
-```python
-SILLY_ADMINPLUS = {
-    'TEMPLATE': 'adminplus.html',
-    'DSAP_PREFIX: 'dsap/',
-}
-```
-
 ### Get a pre-built template
 
 Go in the 'templates' directory you want to make de template appear:
@@ -93,12 +83,14 @@ It can be usefull to open / close things in your apps while running (e.g: close 
 
 ### Steps: 
 
-In the root directory of your project:
+*Same as option 2 but 2 things:*
 
-`$ python -m django_silly_adminplus.cmd plop adminplus`
+- In the root directory of your project:
 
-Everything else is the same as Option 2.
+`$ python -m django_silly_adminplus.cmd plop adminplus+` (note the '+' at the end)
 
-### Plus: `$ ./manage.py migrate`
+- migrate
+
+ `$ ./manage.py migrate`
 
 
