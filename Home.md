@@ -4,7 +4,7 @@
 
 
 ## Option 1: Install only the template
-You will have to work on the template after that.
+You will only be able to add links to your features on the template, nothing too fancy.
 
 ### Minimal settings
 
