@@ -79,7 +79,6 @@ SILLY_ADMINPLUS = {
 urlpatterns = [
     # ...
     path('', include('django_silly_adminplus.urls'),
-    path('', include('_adminplus.urls')
     # ...
 ]
 ```
