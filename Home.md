@@ -46,6 +46,8 @@ Go in the 'templates' directory you want to make de template appear:
 
 Now you have a 'adminplus.html' template, filled with quite a lot of unnecessary things, remove what you don't need, shape it to your liking.
 
+
+
 ## Option 2: Install the app '_adminplus'
 
 The template have a ready-to-use feature that allow you to create new users directly from here (with a properly set password). You can still improve the template to your liking, and the app '_adminplus' is ready for that.
@@ -82,3 +84,21 @@ urlpatterns = [
     # ...
 ]
 ```
+
+## Option 3: Install the app '_adminplus' with a Configuration singleton ready to use
+
+Why ?
+
+It can be usefull to open / close things in your apps while running (e.g: close subscriptions while in closed beta testing)
+
+### Steps: 
+
+In the root directory of your project:
+
+`$ python -m django_silly_adminplus.cmd plop adminplus`
+
+Everything else is the same as Option 2.
+
+### Plus: `$ ./manage.py migrate`
+
+
