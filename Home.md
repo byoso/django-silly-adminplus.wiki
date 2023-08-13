@@ -1,5 +1,10 @@
 # Installation
 
+## Install only the template
+You will have to work on the template after that.
+
+### Minimal settings
+
 `pip install dango-silly-adminplus`
 
 *settings.py*
@@ -10,7 +15,7 @@ INSTALLED_APPS = [
     # ...
 ```
 
-*urls.py*
+*urls.py (of the project)*
 ```python
 urlpatterns = [
     # ...
@@ -19,7 +24,7 @@ urlpatterns = [
 ]
 ```
 
-# Optionnal settings defaults
+### Optionnal settings defaults
 
 *settings.py*
 ```python
@@ -29,9 +34,42 @@ SILLY_ADMINPLUS = {
 }
 ```
 
-# Get a pre-built template
+### Get a pre-built template
 
 Go in the 'templates' directory you want to make de template appear:
 `$ python -m django_silly_adminplus.cmd plop`
 
 Now you have a 'adminplus.html' template, filled with quite a lot of unnecessary things, remove what you don't need, shape it to your liking.
+
+## Install the app '_adminplus'
+
+The template have a ready-to-use feature that allow you to create new users directly from here (with a properly set password). You can still improve the template to your liking, and the app '_adminplus' is ready for that.
+
+### Minimal settings
+
+`$ pip install dango-silly-adminplus`
+
+In the root directory of your project:
+
+`$ python -m django_silly_adminplus.cmd plop adminplus`
+
+Now the app '_adminplus' have been created.
+
+*settings.py*
+```python
+INSTALLED_APPS = [
+    'django_silly_adminplus',  # <- here before the admin
+    'django.contrib.admin',
+    # ...
+    '_adminplus', # <- and that with your local apps
+```
+
+*urls.py (of the project)*
+```python
+urlpatterns = [
+    # ...
+    path('', include('django_silly_adminplus.urls'),
+    path('', include('_adminplus.urls')
+    # ...
+]
+```
