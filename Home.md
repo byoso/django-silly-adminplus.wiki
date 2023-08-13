@@ -32,6 +32,6 @@ SILLY_ADMINPLUS = {
 # Get a pre-built template
 
 Go in the 'templates' directory you want to make de template appear:
-`$ python -m django_silly_adminplus.cmd plop template`
+`$ python -m django_silly_adminplus.cmd plop`
 
 Now you have a 'adminplus.html' template, filled with quite a lot of unnecessary things, remove what you don't need, shape it to your liking.
