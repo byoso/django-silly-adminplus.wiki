@@ -16,6 +16,7 @@ INSTALLED_APPS = [
     'django_silly_adminplus',  # <- here before the admin
     'django.contrib.admin',
     # ...
+]
 ```
 
 *urls.py (of the project)*
@@ -66,6 +67,11 @@ INSTALLED_APPS = [
     'django.contrib.admin',
     # ...
     '_adminplus', # <- and that with your local apps
+]
+
+SILLY_ADMINPLUS = {
+    'USE_ADMINPLUS_APP': True,
+}
 ```
 
 *urls.py (of the project)*
