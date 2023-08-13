@@ -29,7 +29,7 @@ SILLY_ADMINPLUS = {
 }
 ```
 
-# Obtain a pre-built template
+# Get a pre-built template
 
 Go in the 'templates' directory you want to make de template appear:
 `$ python -m django_silly_adminplus.cmd plop template`
