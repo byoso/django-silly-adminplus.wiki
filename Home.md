@@ -1,6 +1,9 @@
 # Installation
 
-## Install only the template
+3 Options are possible.
+
+
+## Option 1: Install only the template
 You will have to work on the template after that.
 
 ### Minimal settings
@@ -41,7 +44,7 @@ Go in the 'templates' directory you want to make de template appear:
 
 Now you have a 'adminplus.html' template, filled with quite a lot of unnecessary things, remove what you don't need, shape it to your liking.
 
-## Install the app '_adminplus'
+## Option 2: Install the app '_adminplus'
 
 The template have a ready-to-use feature that allow you to create new users directly from here (with a properly set password). You can still improve the template to your liking, and the app '_adminplus' is ready for that.
 
